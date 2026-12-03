@@ -1,0 +1,15 @@
+{
+  "name": "bereach",
+  "owner": {
+    "name": "BeReach",
+    "url": "https://bereach.ai"
+  },
+  "description": "BeReach for Claude Code: find the people who match your ideal customer and prepare first messages.",
+  "plugins": [
+    {
+      "name": "bereach",
+      "source": "./",
+      "description": "The BeReach MCP server for Claude Code: find the people who match your ideal customer and prepare first messages."
+    }
+  ]
+}
